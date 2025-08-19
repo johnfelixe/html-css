@@ -1,0 +1,16 @@
+section .elemento1,
+section .elemento2,
+section .elemento3{
+    color: red;
+}
+/* MODIFICANDO LOS ELEMENTOS QUE ESTAN DENTREO DE ALGUN SECTION*/
+section :is(.elemento1,.elemento2,.elemento3) {
+    color: green;
+}
+
+/* SI QUEREMOS QUE NO CAMBIE ESPECIFIADA USAMOS WHERE*/
+section :where(.elemento1,.elemento2,.elemento3) {
+    color: green;
+}
+
+/* EN CASO DE QUE A UL LE SIGA UN DIV MODIFICAMOS EL UL*/

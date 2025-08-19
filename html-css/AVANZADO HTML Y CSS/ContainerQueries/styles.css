@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.container {
+    container-type: inline-size; /* Habilita container queries */
+    container-name: main;
+    width: 100%;          /* Ocupa todo el ancho disponible */
+    max-width: 800px;     /* Límite máximo */
+    margin: auto;         /* Centrar */
+    border: 2px solid #000;
+    padding: 10px;
+}
+
+p {
+    font-size: 8px;
+}
+
+@container main (max-width: 600px) {
+    p {
+        font-size: 20px;
+        color: #f00;
+        background-color: #000;
+    }
+}

@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.flexbox {
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-item {
+    padding: 60px;
+    background-color: #a11;
+    margin: 10px;
+    color: #fff;
+    font-size: 40px;
+    width: 180px;
+}
+
+.flex-item:first-child {
+    background-color: #d34;
+}

@@ -1,0 +1,37 @@
+div {
+    padding: 20px;
+}
+
+h1::first-letter {
+    color: red;
+    font-size: 3em;
+    letter-spacing: -8px;
+}
+
+div::first-line {
+    color: red;
+}
+
+h1::selection {
+    background-color: black;
+    color: #fff;
+}
+
+input::placeholder {
+    color: green;
+    background-color: #000;
+
+}
+
+li::marker {
+    color: rebeccapurple;
+}
+
+li::before {
+    content: 'texto antes';
+    color: blue;
+}
+li::after {
+    content: 'texto despues';
+    color: green;
+}

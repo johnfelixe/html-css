@@ -1,0 +1,21 @@
+div {
+    background: #ededed;
+    padding: 20px;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+}
+
+h1 {
+    margin: 20px;
+    font-size: 20px;
+}
+
+span {
+    color: #999;
+    font-size: 16px;
+    font-weight: 100px;
+}
+
+p{
+    color: #555;
+}

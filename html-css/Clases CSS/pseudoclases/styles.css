@@ -1,0 +1,62 @@
+/* SELECCIONANDO EL PRIMER LI*/
+li:first-child {
+color: blue;
+}
+
+/* SELECCIONANDO EL segundo LI*/
+li:nth-child(3){
+    color: aqua;
+}
+
+/* SELECCIONANDO EL ultimo LI*/
+li:last-child {
+    color: blueviolet;
+}
+
+/* CUANDO PASAMOS POR ENCIMA DE H1*/
+h1:hover {
+    background-color: #ccd;
+    color: #000;
+}
+
+/* MIENTRAS SE HACE CLICK EN H1*/
+h1:active {
+    background-color: #999;
+    color: #fff;
+}
+
+div {
+    border: 2px solid black;
+}
+
+/* SELECCIONANDO EL DIV EN CASO DE ESTAR VACIO*/
+div:empty {
+    border: none;
+}
+
+input[type="checkbox"]{
+    margin: 50px;
+}
+
+input[type="checkbox"]:checked{
+    margin: 0;
+}
+
+/* SELECCIONANDO ENLACES NO VISITADOS */
+a:link {
+    color: red;
+}
+
+/* SELECCIONANDO ENLACES VISITADOS */
+a:visited {
+    color: yellow;
+}
+
+input:invalid {
+    color: red;
+}
+
+input:valid {
+    color: green;
+}
+

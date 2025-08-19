@@ -1,0 +1,24 @@
+div, body {
+    box-sizing: border-box;
+}
+
+.flexbox {
+    display: flex;
+}
+
+.flex-item {
+    background-color: #ccc;
+    padding: 30px;
+    border: 1px solid #f00;
+    flex-grow: 1;
+}
+
+@media screen and (max-width:800px) {
+    body {
+        background-color: yellow;
+    }
+
+    .flexbox {
+        flex-direction: column;
+    }
+}

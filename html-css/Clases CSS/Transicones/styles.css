@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    background-color: #f00;
+    margin: auto;
+    margin-top: 20px;
+    font-size: 60px;
+    text-align: center;
+    font-weight: bold;
+    transition-property: color, background-color;
+    transition-duration: 1s;
+    transition-delay: 1s;
+    color: red;
+}
+
+.box:hover {
+    background-color: blue;
+    color: #fff;
+}

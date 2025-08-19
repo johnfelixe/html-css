@@ -1,0 +1,12 @@
+p {
+    color: green;
+    font-family: "Montserrat";
+    font-size: 13px;
+    font-weight: 900;
+    font-style: italic;
+    text-align: justify;
+    text-decoration: none;
+    line-height: 1.5;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}

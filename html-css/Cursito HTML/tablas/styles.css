@@ -1,0 +1,15 @@
+td, th {
+    text-align: center;
+    padding: 6px;
+    font-family: sans-serif;
+    border: none;
+    border-bottom: 1px solid #000;
+}
+
+
+
+table{
+    width: 100%;
+    border: 2px solid #444;
+    margin: auto;
+}

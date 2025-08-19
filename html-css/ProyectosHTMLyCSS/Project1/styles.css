@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat';
+    background-color: #e2eaff;
+    color: #101632dd;
+}
+
+div, ul, nav, header, footer, a, li, label {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.header__open-nav-buttom {
+    color: #48e;
+    font-size: 3rem;
+    font-weight: 600px;
+    position: absolute;
+    right: 10px;
+}
+
+.header input[type="checkbox"] {
+    display: none;
+}
+
+.header__logo {
+    max-width: 100%;
+    width: 64px;
+    margin: 10px 20px;
+}

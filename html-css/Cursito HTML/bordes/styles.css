@@ -1,0 +1,12 @@
+div {
+    background: red;
+    width: 150px;
+    margin: auto;
+    text-align: center;
+}
+
+div {
+    border-width: 20px;
+    border-color: aqua;
+    border-style: solid;
+}
